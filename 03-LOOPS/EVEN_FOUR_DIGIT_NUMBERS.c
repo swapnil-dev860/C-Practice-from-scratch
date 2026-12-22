@@ -17,6 +17,6 @@ int main(){
 			printf("%d\t",i);
 		}
 	}
-	printf("No of four digit numbers with even individual digit sum is:%d",num);
+	printf("\n \n No of four digit numbers with even individual digit sum is:%d",num);
 	return 0;
 }
